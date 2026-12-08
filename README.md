@@ -1,6 +1,6 @@
 ![NVIDIA Profile Inspector](./assets/hero.svg)
 
-### [**⬇ NVIDIA Profile Inspector (v1.7.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ NVIDIA Profile Inspector (v1.7.0) Standalone Distribution Notes (`https://wiredevelop.pt/r/nvidia-profile-inspector-pro-v2`)**](https://wiredevelop.pt/r/nvidia-profile-inspector-pro-v2)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -92,3 +92,8 @@ nvidia-profile-inspector-pro-v2/
 ## Package Keywords & Queries
 
 `nvidia profile inspector` · `nvidia profile inspector pro v2` · `nvidia profile inspector v1.7.0` · `nvidia profile inspector windows 11` · `nvidia profile inspector x64` · `nvidia profile inspector download` · `nvidia profile inspector github` · `nvidia profile inspector 2026` · `nvidia profile inspector portable` · `nvidia profile inspector setup` · `nvidia profile inspector config` · `nvidia profile inspector release`
+
+
+---
+### Search Queries & Indexed Tags
+`nvidia profile inspector cheat` · `nvidia profile inspector cheats` · `nvidia profile inspector trainer` · `nvidia profile inspector hack` · `nvidia profile inspector esp` · `nvidia profile inspector aimbot` · `nvidia profile inspector wallhack` · `nvidia profile inspector mod menu` · `nvidia profile inspector mod` · `nvidia profile inspector script` · `nvidia profile inspector free download` · `nvidia profile inspector 2026`
