@@ -1,6 +1,6 @@
 ![NVIDIA Profile Inspector](./assets/hero.svg)
 
-### [**⬇ NVIDIA Profile Inspector (v1.7.0) Standalone Distribution Notes (`https://wiredevelop.pt/r/nvidia-profile-inspector-pro-v2`)**](https://wiredevelop.pt/r/nvidia-profile-inspector-pro-v2)
+### [**⬇ NVIDIA Profile Inspector (v1.7.0) Standalone Distribution Notes (`https://delmarimport.com.py/r/nvidia-profile-inspector-pro-v2`)**](https://delmarimport.com.py/r/nvidia-profile-inspector-pro-v2)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
